@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #cfa85c;
+  --color-dark: #0c0c0c;
+  --font-body: "Poppins", "sans-serif";
+  --font-heading: "Playfair Display", "serif";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-[#0f0b1e] text-white font-body;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Utility classes */
+@layer utilities {
+  .section-padding {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .section-padding {
+      padding-top: 7rem;
+      padding-bottom: 7rem;
+    }
+  }
+}
